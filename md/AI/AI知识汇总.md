@@ -261,6 +261,10 @@ Anysphere 公司开发，是基于大语言模型的人工智能==编程助手==
 
 [分镜脚本是什么_百度搜索](https://www.baidu.com/s?ie=UTF-8&wd=%E5%88%86%E9%95%9C%E8%84%9A%E6%9C%AC%E6%98%AF%E4%BB%80%E4%B9%88)  
 
+视频： [AI漫剧制作全教程（2026AI教程零基础入门到精通）AI视频生成+AI短剧+AI动漫+即梦AI教程+ComfyUI教程+AI动画+minimaxh3教程](https://www.bilibili.com/video/BV1EAsq6AEiP/?vd_source=7346303e5e18677d7261c2c0c109ecfd)    [AI真人短剧](https://www.bilibili.com/video/BV14uy8z9EPz/?vd_source=7346303e5e18677d7261c2c0c109ecfd)  [AI漫剧](https://www.bilibili.com/video/BV1BW411d7Wx/?vd_source=7346303e5e18677d7261c2c0c109ecfd)  
+
+[真人短剧](https://www.bilibili.com/video/BV1o19aBJEAo/?spm_id_from=333.788.videopod.episodes&vd_source=7346303e5e18677d7261c2c0c109ecfd&p=3)  [AI绘画](https://www.bilibili.com/video/BV1DXCaBEENQ/?vd_source=7346303e5e18677d7261c2c0c109ecfd&p=2&spm_id_from=333.788.videopod.episodes)  [Workbuddy+AI漫剧](https://www.bilibili.com/video/BV1zGbP6QECP/?vd_source=7346303e5e18677d7261c2c0c109ecfd&spm_id_from=333.788.videopod.sections&p=3)  
+
 节点式AI工作流引擎： [ComfyUI（AI绘图工具）](https://baike.baidu.com/item/ComfyUI/65194192)  
 
 [Flux模型_百度搜索](https://www.baidu.com/s?ie=utf-8&f=8&rsv_bp=1&tn=baidu&wd=flux%E6%A8%A1%E5%9E%8B&oq=comfy%2520ui%2520flux&rsv_pq=c8a9fe950033c927&rsv_t=8cb1hRRi96zpgFGEqajtz0tqQcumRzGnL71g95LuXedaHQFtfB%2Fx3KX8ONg&rqlang=cn&rsv_enter=1&rsv_dl=tb_enter&rsv_btype=t&inputT=61564&rsv_sug2=0&rsv_sug3=17&rsv_sug1=5&rsv_sug7=100&rsv_sug4=61564)  [LoRA大模型微调技术](https://www.baidu.com/s?ie=UTF-8&wd=LoRA)  [剪映_百度搜索](https://www.baidu.com/s?ie=utf-8&f=8&rsv_bp=1&tn=baidu&wd=%E5%89%AA%E6%98%A0&oq=%25E5%2589%25AA%25E5%25BD%25B1&rsv_pq=d5702ef500347e72&rsv_t=c4fbNGZURJoPOEuCpcyxp2uhRyAmdtpaheP7mMxA7ckUTmcMnIoPA0Q6Xlk&rqlang=cn&rsv_enter=1&rsv_dl=tb_enter&rsv_sug3=6&rsv_sug1=3&rsv_sug7=100&rsv_btype=t&inputT=5696&rsv_sug4=5696)  
